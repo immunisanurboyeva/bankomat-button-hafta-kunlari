@@ -1,0 +1,12 @@
+ism qabul qilib salom qaytaruvchi funksiya 
+
+
+ Git hub uchun
+
+echo "# bankomat-button-hafta-kunlari" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/immunisanurboyeva/bankomat-button-hafta-kunlari.git
+git push -u origin main
